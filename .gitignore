@@ -1,0 +1,15 @@
+node_modules/
+out/
+.venv*/
+__pycache__/
+*.wav
+raw-footage/
+references/*.mp4
+references/*.info.json
+references/analysis/
+exports/
+!samples/*.mp4
+templates/hyperframes-hook/hook/
+templates/hyperframes-hook/hook-v/
+templates/hyperframes-hook/out/
+.hyperframes/

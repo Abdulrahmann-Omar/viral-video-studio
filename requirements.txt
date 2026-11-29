@@ -1,0 +1,7 @@
+# Recording, analysis and voice tools (Python 3.12). Remotion, HyperFrames and fonts install with npm in edit/.
+playwright==1.65.1   # uses the installed Chrome or Edge, no browser download
+faster-whisper==1.2.1
+av==15.1.0           # av 16+ breaks faster-whisper 1.2.1
+yt-dlp
+# earshot: uv tool install earshot  (runs scripts/sfx_designer.py with numpy, soundfile, scipy)
+# chatterbox-tts (optional voice-over, GPU): pip install chatterbox-tts soundfile

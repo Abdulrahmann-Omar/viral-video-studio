@@ -1,0 +1,71 @@
+{
+  "note": "One file drives the picture (src/Film.tsx) and the sound (scripts/sfx_designer.py). Change a time here and the click, its zoom and its click sound all move together. All times are film seconds. Design space of the app mock: 1280 x 720.",
+  "fps": 60,
+  "bpm": 120,
+  "duration": 18.0,
+  "brand": { "name": "kettle", "tagline": "One click. The whole follow-up.", "cta": "Try it free  ·  kettle.example" },
+  "hook": {
+    "text": "Summarize Monday's design review",
+    "typeStart": 0.6, "typeEnd": 1.8, "chip": 1.8, "hit": 3.0,
+    "cards": [
+      { "t": 1.95, "title": "Summary", "tag": "5 points" },
+      { "t": 2.07, "title": "Tasks", "tag": "4 owners" },
+      { "t": 2.19, "title": "Recap", "tag": "ready to send" }
+    ]
+  },
+  "title": {
+    "start": 3.0, "end": 5.5,
+    "lines": [
+      { "t": 3.0, "out": 3.95, "words": ["One", "click."], "key": ["click."] },
+      { "t": 4.0, "out": 5.45, "words": ["The", "whole", "follow-up."], "key": ["whole"] }
+    ]
+  },
+  "product": {
+    "start": 5.5, "end": 11.0,
+    "windowIn": [5.3, 5.95],
+    "prompt": "Summarize this meeting",
+    "typing": { "t0": 6.2, "t1": 7.05 },
+    "clicks": [
+      { "t": 6.1, "x": 640, "y": 100, "target": "prompt bar" },
+      { "t": 7.5, "x": 1100, "y": 100, "target": "Summarize" }
+    ],
+    "working": [7.5, 8.0],
+    "speedChip": [7.55, 7.95],
+    "bullets": [8.0, 8.3, 8.6],
+    "tasks": [8.95, 9.1, 9.25],
+    "counter": [9.8, 10.6],
+    "camera": [
+      { "t": 5.55, "x": 640, "y": 360, "s": 1.0 },
+      { "t": 5.95, "x": 720, "y": 104, "s": 1.65 },
+      { "t": 7.05, "x": 720, "y": 104, "s": 1.65 },
+      { "t": 7.3,  "x": 1040, "y": 104, "s": 2.4 },
+      { "t": 7.9,  "x": 1040, "y": 104, "s": 2.4 },
+      { "t": 8.4,  "x": 500, "y": 300, "s": 1.45 },
+      { "t": 9.2,  "x": 990, "y": 300, "s": 1.45 },
+      { "t": 10.3, "x": 640, "y": 360, "s": 1.0 }
+    ],
+    "cursor": [
+      { "t": 5.5,  "x": 980,  "y": 430 },
+      { "t": 6.05, "x": 640,  "y": 100 },
+      { "t": 7.1,  "x": 800,  "y": 112 },
+      { "t": 7.45, "x": 1100, "y": 100 },
+      { "t": 7.9,  "x": 1180, "y": 170 },
+      { "t": 9.0,  "x": 1100, "y": 280 },
+      { "t": 10.4, "x": 1000, "y": 430 }
+    ],
+    "callouts": [
+      { "t0": 6.0, "t1": 7.3, "text": "Say it in your own words" },
+      { "t0": 8.0, "t1": 9.0, "text": "Notes in seconds" },
+      { "t0": 9.2, "t1": 10.5, "text": "Tasks, owners, dates" }
+    ]
+  },
+  "montage": {
+    "start": 11.0, "end": 14.0, "beat": 0.5,
+    "words": ["Notes", "Tasks", "Owners", "Dates", "Recap", "Sent"]
+  },
+  "end": {
+    "start": 14.0,
+    "dotGrow": [14.0, 14.35], "dotShrink": [14.35, 14.75], "dotSlide": [14.75, 15.05],
+    "letters": [15.0, 15.45], "mark": [15.45, 15.95], "tagline": 16.0, "cta": 16.3
+  }
+}
